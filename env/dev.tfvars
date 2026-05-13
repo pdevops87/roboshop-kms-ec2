@@ -7,12 +7,15 @@ default_vpc_cidr_block="172.31.0.0/16"
 default_route_table_id="rtb-0a2e9ff93585c96fd"
 availability_zone = ["us-east-1a","us-east-1b"]
 components = {
-  mongodb = {
-    ssh_port=22
-    port = 27017
-    instance_type = "t3.micro"
-
-  }
+    frontend = {
+      instance_type="t2.micro"
+    }
+#   mongodb = {
+#     ssh_port=22
+#     port = 27017
+#     instance_type = "t3.micro"
+#
+#   }
 #   redis = {
 #     port = 6379
 #     instance_type="t3.micro"

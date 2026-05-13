@@ -1,10 +1,10 @@
 resource "aws_instance" "instance" {
   for_each = var.components
-  depends_on = [aws_vpc.vpc,aws_security_group.sg]
   ami           = var.ami
   instance_type = each.value["instance_type"]
-  subnet_id = aws_subnet.private[0].id
-  security_groups = [aws_security_group.sg[each.key].id]
+
+#   security_groups = [aws_security_group.sg[each.key].id]
+  vpc_security_group_ids = ["allow-all" ]
 #   to stop recreating an instance whenever there are any update/changes
 #   lifecycle {
 #     prevent_destroy = true
