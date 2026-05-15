@@ -24,3 +24,11 @@ So:
 ACM → gives certificate
 TLS → uses certificate to encrypt traffic
 HTTPS → secure HTTP using TLS
+
+
+
+* today work : run github action runner ci/cd pipeline
+* run kms for both ec2 and eks
+* check LB under public subnets and check service type LB is created under public subnets or not
+* run roboshop application 
+* 
